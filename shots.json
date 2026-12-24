@@ -1,0 +1,72 @@
+{
+  "screenshots": [
+    {
+      "file": "1-arena.jpg",
+      "screen": "arena",
+      "url": "#arena?seed=20261213&a=volume-sprinter&b=margin-bot&auto=12",
+      "width": 1280,
+      "height": 800,
+      "bytes": 177479,
+      "sha256": "89bc4c1bff2412a69d44bd7771bd8ff0868dff3c64b309d1789639327b41d775",
+      "caption": "Live duel cover mid-order: two huge cyan/coral robot mascots face off with a giant VS, both envelopes are open (one PASS, one bid 16), the order card explains the result, both scores and capacity bars are inside the frame, and the full seed plus 12-hex log hash are readable at 48px.",
+      "checks": {
+        "seedShown": "20261213",
+        "hashShown": "a0edb9b2e111",
+        "seedHashFontPx": 48,
+        "bidsRevealed": true,
+        "scoresAndCapacityInsideFrame": true,
+        "mascotsUnobstructed": true,
+        "consoleErrors": 0
+      }
+    },
+    {
+      "file": "2-replay.jpg",
+      "screen": "replay",
+      "url": "#replay?seed=20261213&a=volume-sprinter&b=margin-bot&turning=1",
+      "width": 1280,
+      "height": 800,
+      "bytes": 206091,
+      "sha256": "41c3e61acac1bac6d211973481ca79c3a4a6ac2b9aa0f01088e29703e15a4c02",
+      "caption": "Replay at the turning point: full seed and hash at 48px, a verification badge, all 60 timeline chips across two playings with the selected/turning chip, and the stepped-order explanation with bids, profits, capacity, combined totals, and the turning-point badge inside the frame.",
+      "checks": {
+        "seedShown": "20261213",
+        "hashShown": "a0edb9b2e111",
+        "seedHashFontPx": 48,
+        "chips": 60,
+        "selected": "1:13",
+        "turning": "1:13",
+        "verification": "VERIFIED \u00b7 RE-RUN MATCH a0edb9b2e111",
+        "detailInsideFrame": true,
+        "consoleErrors": 0
+      }
+    },
+    {
+      "file": "3-league-compare.jpg",
+      "screen": "league",
+      "url": "#league",
+      "width": 1280,
+      "height": 800,
+      "bytes": 186726,
+      "sha256": "1b316086e79cbf7bfd67a510ed935faa763a1edcbbd9f827a6265a0b4a94390d",
+      "caption": "League and version lab: all 8 compact league rows, version X vs Y with score difference -140 and a visible changed-orders list (24 shown of 82), horizontal opponent/seed toggles, and a bottom developer strip with the bot interface and JSON export/import controls.",
+      "checks": {
+        "leagueRows": 8,
+        "allRowsInViewport": true,
+        "scoreDifference": -140,
+        "changedItemsShown": 24,
+        "changedListVisible": true,
+        "toggleLayout": "two horizontal rows",
+        "devStripInsideFrame": true,
+        "consoleErrors": 0
+      }
+    }
+  ],
+  "capture": {
+    "viewport": "1280x800",
+    "deviceScaleFactor": 1,
+    "format": "jpeg",
+    "quality": 88,
+    "method": "headless Chromium via CDP Page.captureScreenshot against a local static server",
+    "maxBytesPerImage": 262144
+  }
+}
