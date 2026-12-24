@@ -2,6 +2,7 @@
 
 [![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 [![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/mohamad824/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b-v2/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/mohamad824/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b-v2/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 BotArena is a fresh, original replayable duel arena for autonomous bots. It implements the sealed-bid delivery rules exactly, generates orders deterministically from a seed with mulberry32, plays every order sequence twice with seats swapped, and ships a hash-verified replay, a 112-duel round-robin league with Elo, a version X-vs-Y lab, and a sandboxed custom bot editor.
 
